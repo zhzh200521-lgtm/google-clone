@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="top-bar">
+        <div class="top-links">
+            <a href="https://mail.google.com">Gmail</a>
+            <a href="https://images.google.com">Images</a>
+            <button class="apps" title="Google apps">⠿</button>
+            <button class="sign-in">Sign in</button>
+        </div>
+    </header>
+
+    <main class="main-content">
+
+        <div class="logo" aria-label="Google">
+            <span class="blue">G</span><span class="red">o</span><span class="yellow">o</span><span class="blue">g</span><span class="green">l</span><span class="red">e</span>
+        </div>
+
+        <form id="searchForm">
+
+            <div class="search-box">
+
+                <span class="search-icon">
+                    <svg viewBox="0 0 24 24">
+                        <circle cx="10.5" cy="10.5" r="6.5"
+                        fill="none" stroke="currentColor" stroke-width="1.8"/>
+                        <path d="M16 16L21 21"
+                        fill="none" stroke="currentColor" stroke-width="1.8"/>
+                    </svg>
+                </span>
+
+                <input type="text" id="searchInput"
+                autocomplete="off" aria-label="Search">
+
+                <span class="tools">
+
+                    <span class="tool" title="Voice search">
+                        <svg viewBox="0 0 24 24">
+                            <path fill="#4285F4"
+                            d="M12 14a3 3 0 003-3V5a3 3 0 00-6 0v6a3 3 0 003 3z"/>
+                            <path fill="#34A853"
+                            d="M7 11a5 5 0 0010 0h2a7 7 0 01-6 6.93V21h-2v-3.07A7 7 0 015 11h2z"/>
+                            <path fill="#EA4335"
+                            d="M5 11h2a5 5 0 0010 0h2"/>
+                        </svg>
+                    </span>
+
+                    <span class="tool" title="Search by image">
+                        <svg viewBox="0 0 24 24">
+                            <path fill="#4285F4"
+                            d="M9 3H5a2 2 0 00-2 2v4h2V5h4V3z"/>
+                            <path fill="#EA4335"
+                            d="M15 3h4a2 2 0 012 2v4h-2V5h-4V3z"/>
+                            <path fill="#FBBC05"
+                            d="M3 15v4a2 2 0 002 2h4v-2H5v-4H3z"/>
+                            <path fill="#34A853"
+                            d="M21 15v4a2 2 0 01-2 2h-4v-2h4v-4h2z"/>
+                            <circle cx="12" cy="12" r="4"
+                            fill="none" stroke="#4285F4" stroke-width="2"/>
+                        </svg>
+                    </span>
+
+                </span>
+
+            </div>
+
+            <div class="buttons">
+                <button type="submit">Google Search</button>
+                <button type="button" id="luckyBtn">
+                    I'm Feeling Lucky
+                </button>
+            </div>
+
+        </form>
+
+        <div class="languages">
+            Google offered in:
+            <a href="https://www.google.com/?hl=ar">العربية</a>
+        </div>
+
+    </main>
+
+    <footer>
+
+        <div class="country">
+            Iraq
+        </div>
+
+        <div class="footer-links">
+            <div class="footer-left">
+                <a href="https://about.google/">About</a>
+                <a href="https://ads.google.com/">Advertising</a>
+                <a href="https://www.google.com/business/">Business</a>
+                <a href="https://www.google.com/search/howsearchworks/">How Search works</a>
+            </div>
+
+            <div class="footer-right">
+                <a href="https://policies.google.com/privacy">Privacy</a>
+                <a href="https://policies.google.com/terms">Terms</a>
+                <a href="https://www.google.com/preferences">Settings</a>
+            </div>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
